@@ -31,7 +31,7 @@ Regular expressions (regexps) are patterns which describe the contents of a stri
 Reference: http://ruby-doc.org/core-2.2.0/Regexp.html
 
 
-#TempFile
+*TempFile*
 
 A utility class for managing temporary files. When you create a Tempfile object, it will create a temporary file with a unique filename. A Tempfile objects behaves just like a File object, and you can perform all the usual file operations on it: reading data, writing data, changing its permissions, etc. So although this class does not explicitly document all instance methods supported by File, you can in fact call any File instance method on a Tempfile object.
 
