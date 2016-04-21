@@ -2,7 +2,7 @@
 
 This page will give you detailed information on how the flags (arguments) given to whitewidow work, and how they enable whitewidow to run. 
 
-Whitewidow has a total of four different arguments available, `-h`, `-e`, `-d`, `-f`. These flags allow the program to perform certain aspects that are crucial for whitewidow to run properly. In a nutshell the flags tell whitewidow what to do by using the Ruby gem `OptParse`. (For more information on `OptParse` see the following link[[1]](https://github.com/Ekultek/whitewidow/wiki/References)
+Whitewidow has a total of four different arguments available, `-h`, `-e`, `-d`, `-f`. These flags allow the program to perform certain aspects that are crucial for whitewidow to run properly. In a nutshell the flags tell whitewidow what to do by using the Ruby gem `OptParse`. (For more information on `OptParse` see the following link[[1]](https://github.com/Ekultek/whitewidow/wiki/References))
 What exactly are the importance of these flags? Well here is a basic concept of what they do:
 * `-h` or `--help` will show whitewidows help page, this page is not very explanatory but will provide a basic concept of how to run the program.
 * `-e` or `--example` this will run whitewidows examples page, it will provide you with examples of how the flags react when run.
