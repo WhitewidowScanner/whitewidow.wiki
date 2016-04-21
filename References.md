@@ -62,3 +62,15 @@ Reference: http://ruby-doc.org/core-2.2.0/ArgumentError.html
 Stack Overflow is a question and answer site for professional and enthusiast programmers. It's built and run by you as part of the Stack Exchange network of Q&A sites. With your help, we're working together to build a library of detailed answers to every question about programming.
 
 Reference: http://stackoverflow.com/tour
+
+*Webcache*
+
+A WebmasterWorld thread reports that some users are seeing the URL webcache.googleusercontent.com being used for the Cache link in the Google search results. Typically, Google does not use a name based URL for the cache link, such as google.com or the one above. Typically, Google would use an IP address.
+
+Reference: https://www.seroundtable.com/archives/021929.html
+
+*Blacklist*
+
+In computing, a blacklist or block list is a basic access control mechanism that allows through all elements (email addresses, users, passwords, URLs, IP addresses, domain names, file hashes, etc.), except those explicitly mentioned. Those items on the list are denied access
+
+Reference: https://en.wikipedia.org/wiki/Blacklist_%28computing%29
