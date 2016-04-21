@@ -56,3 +56,9 @@ Reference: http://www.tutorialspoint.com/web_developers_guide/web_server_types.h
 Raised when the arguments are wrong and there isn't a more specific Exception class.
 
 Reference: http://ruby-doc.org/core-2.2.0/ArgumentError.html
+
+*StackOverflow*
+
+Stack Overflow is a question and answer site for professional and enthusiast programmers. It's built and run by you as part of the Stack Exchange network of Q&A sites. With your help, we're working together to build a library of detailed answers to every question about programming.
+
+Reference: http://stackoverflow.com/tour
