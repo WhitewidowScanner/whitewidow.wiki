@@ -45,4 +45,8 @@ A utility class for managing temporary files. When you create a Tempfile object,
 
 Reference: http://ruby-doc.org/stdlib-1.9.3/libdoc/tempfile/rdoc/Tempfile.html
 
-#
+#Argument Error
+
+Raised when the arguments are wrong and there isn't a more specific Exception class.
+
+Reference: http://ruby-doc.org/core-2.2.0/ArgumentError.html
