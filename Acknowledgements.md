@@ -6,3 +6,7 @@ Contributors:
 * airatkazan     (Helped with the program)
 * Axon           (Advertised whitewidow multiple times)
 * Mehedi Shakeel (Created a video for whitewidow setup https://www.youtube.com/watch?v=SujWnZ5wB-w)
+
+
+Acknowledgements to third party developers
+* sqlmap devs, these guys are geniuses thanks for letting me use it.
