@@ -75,7 +75,7 @@ In computing, a blacklist or block list is a basic access control mechanism that
 
 Reference: https://en.wikipedia.org/wiki/Blacklist_%28computing%29
 
-#Third part tools use
+#Third party tools used
 
 *sqlmap*
 
