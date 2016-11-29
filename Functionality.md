@@ -12,7 +12,7 @@
     --dry-run              (Runs the program but doesn't search the sites for vulnerabilities, prompts for input)
     --batch                (Used in conjunction with dry run, doesn't prompt for input)
 
-## Anomity and hiding yourself flags, these flags are for making yourself anonymous:
+## Anomity flags, these flags are for making yourself anonymous:
 
     -p/--proxy IP:PORT     (Configure the program to run behind a proxy, must use the ":")
     --rand-agent           (Use a random user agent header instead of the default)
