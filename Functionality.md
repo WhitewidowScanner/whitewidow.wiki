@@ -20,6 +20,7 @@
 ## Processing flags, these flags will process the already found sites and run them.
 
     --sqlmap                (Will launch sqlmap and use the SQL_VULN.LOG file as the bulk file, will prompt you for your commands)
+    -D/--dork DORK          (Will run with your own custom dork)
 
 ## Random and misc flags, these flags really have nothing to do with the programs functionality but will help with stuff, kinda..
 
