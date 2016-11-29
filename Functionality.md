@@ -1,4 +1,4 @@
-# Whitewidow has a total of 12 flags as of now.
+# Whitewidow has a total of 13 flags as of now.
 
 ## Mandatory flags, that have to be run for the program to do anything:
 
