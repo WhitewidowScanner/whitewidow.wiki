@@ -1,11 +1,13 @@
 # Here you will find all the acknowledgements for everyone who has helped with whitewidow or allowed their tools to be used by whitewidow.
 
-Contributors:
-* xuchunyang     (Fixed the shebang when the program first came out)
-* bararchy       (Came up with some ideas for the program)
-* airatkazan     (Helped with the program)
-* Axon           (Advertised whitewidow multiple times)
-* Mehedi Shakeel (Created a video for whitewidow setup https://www.youtube.com/watch?v=SujWnZ5wB-w)
+Credits to contributors:
+       - xuchunyang
+       - bararchy
+       - airatkazan
+       - Axon
+       - Mehedi Shakeel (Don't think I have you on here, thanks for the vid: https://www.youtube.com/watch?v=SujWnZ5wB-w)
+       - Shazgul (For the IO errors)
+       - TylerRockwell <- you the shit
 
 
 Acknowledgements to third party developers
